@@ -1,0 +1,12 @@
+.env
+.DS_Store
+node_modules/
+*.log
+.npm
+.gradle
+.expo
+build/
+dist/
+ios/Pods/
+android/.gradle/
+*-firebase-adminsdk-*.json
